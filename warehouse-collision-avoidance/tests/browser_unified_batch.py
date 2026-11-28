@@ -14,8 +14,8 @@ with sync_playwright() as p:
     page.on("console",lambda m:errors.append(m.text) if m.type=="error" else None)
     try:
         page.goto(BASE+"/algorithm?section=implementation&public=1")
-        expect(page.locator(".unified-batch")).to_contain_text(BATCH,timeout=30000)
-        expect(page.get_by_label("공통 실험 배치",exact=True)).to_have_value(BATCH)
+        expect(page.locator(".unified-batch")).to_have_count(0)
+        assert page.locator(".unified-batch select,.unified-batch button").count()==0
         page.get_by_role("button",name="알고리즘 비교",exact=True).click()
         panel=page.locator('.unified-dashboard section[data-source-batch="'+BATCH+'"]')
         expect(panel.locator(".table-scroll tbody tr")).to_have_count(90,timeout=30000)

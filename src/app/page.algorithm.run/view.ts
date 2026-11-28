@@ -297,19 +297,21 @@ export class Component implements OnInit, OnDestroy {
     ];
     public savedMessage = '';
     private batchEpoch=0;
-    public selectedBatchId = '';
+    public readonly verifiedBatchId = '20261117T133155_2c92afba';
+    public selectedBatchId = this.verifiedBatchId;
     public unifiedBatch:any = null;
     public unifiedAvailable:string[] = [];
     public comparisonBatchId = '';
     public followBatch = true;
-    public async selectUnifiedBatch(id='') {
+    public async selectUnifiedBatch(id=this.verifiedBatchId) {
+        id=this.verifiedBatchId;
         const epoch=++this.batchEpoch;
         const response:any=await wiz.call('live_newton',{action:'unified_status',batch_id:id});
         if(response.code!==200){this.savedMessage=response.message||'통일 배치 조회 실패';return;}
         if(epoch!==this.batchEpoch) return;
         this.unifiedAvailable=response.data.available||[];
-        if(response.data.status!=='complete'){this.unifiedBatch=null;return;}
-        this.unifiedBatch=response.data;this.selectedBatchId=response.data.id;this.followBatch=true;
+        if(response.data.status!=='complete'||response.data.id!==this.verifiedBatchId){this.unifiedBatch=null;this.savedMessage='고정된 검증 배치를 읽을 수 없습니다.';return;}
+        this.unifiedBatch=response.data;this.selectedBatchId=this.verifiedBatchId;this.followBatch=true;
         const c=this.unifiedBatch.config;
         this.scenario=c.scenario;this.agents=c.agent_count;this.encounterMode=c.encounter_mode;
         this.populationMode=c.population_mode;this.crossingPatrol=c.encounter_mode==='crossing';
@@ -360,7 +362,7 @@ export class Component implements OnInit, OnDestroy {
 
     public comparisonRuns:any[] = [];
     public get comparisonRows(){return this.comparisonRuns;}
-    public message = '설정을 확인한 뒤 Start를 눌러 실제 Newton CPU 시뮬레이션을 실행하세요.';
+    public message = '';
     public runs: any[] = [];
     public selected: any = null;
     public frame = 0;

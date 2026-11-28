@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "fixed_batch": "20261117T133155_2c92afba",
+  "no_batch_picker": true,
+  "no_batch_banner": true,
+  "capture_date": "2026-11-28",
+  "start_in_newton_panel": true,
+  "actual_algorithms": 3,
+  "panel_remains_visible": true,
+  "batch_rows_preserved": 90,
+  "errors": []
+}

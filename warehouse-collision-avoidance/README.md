@@ -2,7 +2,7 @@
 
 *A physics-based engineering study of Naive, Velocity Obstacles, and ORCA across six warehouse layouts.*
 
-**Updated December 11, 2026.** The experiments below were measured on November 17, 2026; the demonstration video was recorded from the running application on December 7. Updating this article does not imply a new benchmark run.
+**Updated December 11, 2026.** The experiments below were measured on November 17, 2026; the replacement demonstration video was recorded from the running application on December 11. Updating this article does not imply a new benchmark run.
 
 ## Watch the Project in Action
 
@@ -12,9 +12,9 @@
 
 [![Live comparison of Naive, VO, and ORCA](docs/demo/parallel-demo.png)](docs/demo/warehouse-live-demo.webm)
 
-Here, **video link** means a clickable link to this project's recorded demonstration—not a tutorial, a paper's video, or a requirement to use YouTube. The recording is a repository-hosted WebM file (21.68 seconds, 1440 × 1080, 25 fps). The thumbnail opens the video; the download link provides the same file. If a submission platform specifically requires YouTube or another streaming host, that would be a separate hosting requirement.
+Here, **video link** means a clickable link to this project's recorded demonstration—not a tutorial, a paper's video, or a requirement to use YouTube. The recording is a repository-hosted WebM file (52.24 seconds, 1920 × 1800, 25 fps). The thumbnail opens the video; the download link provides the same file. If a submission platform specifically requires YouTube or another streaming host, that would be a separate hosting requirement.
 
-The recording shows three independent Newton CPU sessions advancing under the same configuration, a shared pause, and the preserved 90-row comparison. It is a short interaction demonstration, not footage of all 90 experiments or proof that every run succeeds. The interface language in the recording is Korean; this article explains the system in English. [Recording verification](docs/demo/verification.json).
+The replacement recording keeps all three complete algorithm cards visible, including their maps, trajectories, simulated time, contact counts, and safety-margin events. It shows Naive, VO, and ORCA advancing in independent Newton CPU environments under the same configuration, followed by a shared pause at 16.7 seconds of simulated time. Browser viewport and video dimensions match, avoiding the earlier bottom-edge clipping. Card boundaries were checked at nine points during the moving sequence. It is a short interaction demonstration, not footage of all 90 experiments or proof that every run succeeds. The interface language in the recording is Korean; this article explains the system in English. [Recording verification](docs/demo/verification.json).
 
 ## Problem: A Short Path Can Still Be an Unsafe Path
 

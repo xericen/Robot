@@ -1,8 +1,337 @@
 {
-  "recorded_on": "2026-12-07",
+  "recorded_on": "2026-12-11",
+  "viewport": {
+    "width": 1920,
+    "height": 1800
+  },
+  "video_size": {
+    "width": 1920,
+    "height": 1800
+  },
   "actual_cpu_sessions": 3,
-  "all_sessions_advanced": true,
-  "comparison_rows": 90,
+  "all_cards_fully_inside_video": true,
+  "visibility_samples": [
+    [
+      {
+        "algorithm": "naive",
+        "time": 2.066667,
+        "box": {
+          "x": 49,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "Naive \u00b7 R0\nrunning\n\n2.066667s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "vo",
+        "time": 2.066667,
+        "box": {
+          "x": 576.328125,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "VO \u00b7 R0\nrunning\n\n2.066667s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "orca",
+        "time": 2.066667,
+        "box": {
+          "x": 1103.65625,
+          "y": 1042.890625,
+          "width": 511.34375,
+          "height": 389
+        },
+        "text": "ORCA \u00b7 R0\nrunning\n\n2.066667s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      }
+    ],
+    [
+      {
+        "algorithm": "naive",
+        "time": 3.8,
+        "box": {
+          "x": 49,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "Naive \u00b7 R0\nrunning\n\n3.8s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "vo",
+        "time": 3.8,
+        "box": {
+          "x": 576.328125,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "VO \u00b7 R0\nrunning\n\n3.8s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "orca",
+        "time": 3.8,
+        "box": {
+          "x": 1103.65625,
+          "y": 1042.890625,
+          "width": 511.34375,
+          "height": 389
+        },
+        "text": "ORCA \u00b7 R0\nrunning\n\n3.8s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      }
+    ],
+    [
+      {
+        "algorithm": "naive",
+        "time": 5.3,
+        "box": {
+          "x": 49,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "Naive \u00b7 R0\nrunning\n\n5.3s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "vo",
+        "time": 5.3,
+        "box": {
+          "x": 576.328125,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "VO \u00b7 R0\nrunning\n\n5.3s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "orca",
+        "time": 5.3,
+        "box": {
+          "x": 1103.65625,
+          "y": 1042.890625,
+          "width": 511.34375,
+          "height": 389
+        },
+        "text": "ORCA \u00b7 R0\nrunning\n\n5.3s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      }
+    ],
+    [
+      {
+        "algorithm": "naive",
+        "time": 7.133333,
+        "box": {
+          "x": 49,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "Naive \u00b7 R0\nrunning\n\n7.133333s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 3\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "vo",
+        "time": 7.133333,
+        "box": {
+          "x": 576.328125,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "VO \u00b7 R0\nrunning\n\n7.133333s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "orca",
+        "time": 7.133333,
+        "box": {
+          "x": 1103.65625,
+          "y": 1042.890625,
+          "width": 511.34375,
+          "height": 389
+        },
+        "text": "ORCA \u00b7 R0\nrunning\n\n7.133333s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 1\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      }
+    ],
+    [
+      {
+        "algorithm": "naive",
+        "time": 9.066667,
+        "box": {
+          "x": 49,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "Naive \u00b7 R0\nrunning\n\n9.066667s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 14\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "vo",
+        "time": 9.066667,
+        "box": {
+          "x": 576.328125,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "VO \u00b7 R0\nrunning\n\n9.066667s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "orca",
+        "time": 9.066667,
+        "box": {
+          "x": 1103.65625,
+          "y": 1042.890625,
+          "width": 511.34375,
+          "height": 389
+        },
+        "text": "ORCA \u00b7 R0\nrunning\n\n9.066667s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 1\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      }
+    ],
+    [
+      {
+        "algorithm": "naive",
+        "time": 10.866667,
+        "box": {
+          "x": 49,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "Naive \u00b7 R0\nrunning\n\n10.866667s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 16\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "vo",
+        "time": 10.866667,
+        "box": {
+          "x": 576.328125,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "VO \u00b7 R0\nrunning\n\n10.866667s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "orca",
+        "time": 10.866667,
+        "box": {
+          "x": 1103.65625,
+          "y": 1042.890625,
+          "width": 511.34375,
+          "height": 389
+        },
+        "text": "ORCA \u00b7 R0\nrunning\n\n10.866667s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 1\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      }
+    ],
+    [
+      {
+        "algorithm": "naive",
+        "time": 12.7,
+        "box": {
+          "x": 49,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "Naive \u00b7 R0\nrunning\n\n12.7s \u00b7 \ucda9\ub3cc 1 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 16\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "vo",
+        "time": 12.7,
+        "box": {
+          "x": 576.328125,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "VO \u00b7 R0\nrunning\n\n12.7s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "orca",
+        "time": 12.7,
+        "box": {
+          "x": 1103.65625,
+          "y": 1042.890625,
+          "width": 511.34375,
+          "height": 389
+        },
+        "text": "ORCA \u00b7 R0\nrunning\n\n12.7s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 2\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      }
+    ],
+    [
+      {
+        "algorithm": "naive",
+        "time": 14.7,
+        "box": {
+          "x": 49,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "Naive \u00b7 R0\nrunning\n\n14.7s \u00b7 \ucda9\ub3cc 1 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 16\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "vo",
+        "time": 14.7,
+        "box": {
+          "x": 576.328125,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "VO \u00b7 R0\nrunning\n\n14.7s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "orca",
+        "time": 14.7,
+        "box": {
+          "x": 1103.65625,
+          "y": 1042.890625,
+          "width": 511.34375,
+          "height": 389
+        },
+        "text": "ORCA \u00b7 R0\nrunning\n\n14.7s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 2\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      }
+    ],
+    [
+      {
+        "algorithm": "naive",
+        "time": 16.666667,
+        "box": {
+          "x": 49,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "Naive \u00b7 R0\nrunning\n\n16.666667s \u00b7 \ucda9\ub3cc 1 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 16\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "vo",
+        "time": 16.666667,
+        "box": {
+          "x": 576.328125,
+          "y": 1042.890625,
+          "width": 511.328125,
+          "height": 389
+        },
+        "text": "VO \u00b7 R0\nrunning\n\n16.666667s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 0\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      },
+      {
+        "algorithm": "orca",
+        "time": 16.666667,
+        "box": {
+          "x": 1103.65625,
+          "y": 1042.890625,
+          "width": 511.34375,
+          "height": 389
+        },
+        "text": "ORCA \u00b7 R0\nrunning\n\n16.666667s \u00b7 \ucda9\ub3cc 0 \u00b7 \uc548\uc804\uac70\ub9ac \uc704\ubc18 2\n\n4\uba85 \uc791\uc5c5\uc790 \u00b7 0\ub300 \ucd94\uac00 AMR \u00b7 crossing"
+      }
+    ]
+  ],
+  "final_times": {
+    "naive": 16.7,
+    "vo": 16.7,
+    "orca": 16.7
+  },
   "page_errors": [],
-  "note": "Live browser recording; historical 90-condition experiment was not rerun."
+  "note": "Actual live 2D comparison, all three complete cards and telemetry visible. No viewport-to-video downscaling. Not a rerun of the 90-condition benchmark."
 }

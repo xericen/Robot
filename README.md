@@ -2,7 +2,7 @@
 
 *A physics-based engineering study of Naive, Velocity Obstacles, and ORCA across six warehouse layouts.*
 
-**Updated December 7, 2026.** The experiments below were measured on November 17, 2026; the demonstration video was recorded from the running application on December 7. Updating this article does not imply a new benchmark run.
+**Updated December 11, 2026.** The experiments below were measured on November 17, 2026; the demonstration video was recorded from the running application on December 7. Updating this article does not imply a new benchmark run.
 
 ## Watch the Project in Action
 
@@ -11,6 +11,8 @@
 [Download the WebM video](https://raw.githubusercontent.com/xericen/Robot/main/warehouse-collision-avoidance/docs/demo/warehouse-live-demo.webm) if your Markdown viewer does not play it inline.
 
 [![Live comparison of Naive, VO, and ORCA](warehouse-collision-avoidance/docs/demo/parallel-demo.png)](warehouse-collision-avoidance/docs/demo/warehouse-live-demo.webm)
+
+Here, **video link** means a clickable link to this project's recorded demonstration—not a tutorial, a paper's video, or a requirement to use YouTube. The recording is a repository-hosted WebM file (21.68 seconds, 1440 × 1080, 25 fps). The thumbnail opens the video; the download link provides the same file. If a submission platform specifically requires YouTube or another streaming host, that would be a separate hosting requirement.
 
 The recording shows three independent Newton CPU sessions advancing under the same configuration, a shared pause, and the preserved 90-row comparison. It is a short interaction demonstration, not footage of all 90 experiments or proof that every run succeeds. The interface language in the recording is Korean; this article explains the system in English. [Recording verification](warehouse-collision-avoidance/docs/demo/verification.json).
 
@@ -170,6 +172,23 @@ The display path uses bounded queues, binary batches, and rendering progress che
 Python 3.12 implements simulation, experiment runners, and analysis. TypeScript handles dashboard control. Viser/WebGL renders the warehouse; NumPy, Pandas, SciPy, and Matplotlib support computation and figures. pytest, Node.js, Playwright, and Chromium cover physics, data contracts, UI methods, and actual browser behavior.
 
 The earlier Pygame implementation is retained as a separate preliminary experiment. Its results should not be combined with Newton measurements as if they came from the same engine.
+
+### Additional technologies actually used in the code
+
+| Technology or technique | Where it is used | Why it matters |
+|---|---|---|
+| Trimesh | `warehouse_visuals.py` | Builds robot, worker, and rack render meshes procedurally; visual meshes remain separate from Newton colliders |
+| WebSockets | `viewer_transport.py` | Connects the local transport bridge to Viser's message stream |
+| HTTP bridge and binary framing | `viewer_transport.py`, `viewer_transport.js` | Carries ordered viewer messages through bounded queues and binary batches |
+| Python subprocesses and file-based IPC | `newton_live.py` and the session API | Isolates the Newton runtime and exchanges configuration, commands, and status |
+| Threading and queues | `viewer_transport.py` | Receives messages while enforcing bounded buffering |
+| SHA-256 and atomic file replacement | Experiment archives and batch verification | Detects changed inputs and avoids exposing partially written result files |
+| Seed-cluster bootstrap and paired analysis | `research_statistics.py` | Respects repeated measurements across maps rather than counting each row as an independent seed |
+| Playwright video capture and FFmpeg | Documentation recording workflow | Records the actual browser interaction and checks that the resulting VP9/WebM stream decodes |
+
+Trimesh and WebSockets are imported directly by the application and are available in the tested environment through its installed dependency stack. The dependency files remain the installation entry points. The documentation recording tools are separate from the simulation runtime; they are not needed to run a headless experiment.
+
+The implementation also uses NumPy vector operations, SciPy layout connectivity analysis, Pandas CSV aggregation, Matplotlib figures with Noto Sans KR, and explicit run IDs. These details describe what the source actually uses; they do not imply a complete independent web deployment or production safety certification.
 
 Key modules:
 
